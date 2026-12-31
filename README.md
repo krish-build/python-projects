@@ -9,8 +9,8 @@ I'm building practical Python projects to strengthen my programming fundamentals
 | No. | Project | Description | Status |
 |---|---|---|---|
 | 01 | [Number Guessing Game](./01-Number-Guessing-Game/) | A number guessing game with three difficulty levels and limited attempts. | Completed |
-| 02 | Password Generator | Generate random passwords with customizable options. | In Progress |
-| 03 | Countdown Timer | A simple countdown timer. | Planned |
+| 02 | [Password Generator](./02-Password-Generator/) | Generate random passwords with customizable options. | Completed |
+| 03 | Countdown Timer | A simple countdown timer. | In Progress |
 | 04 | Hangman | A word guessing game. | Planned |
 | 05 | QR Code Generator | Generate QR codes using Python. | Planned |
 | 06 | Expense Tracker | Track and manage expenses. | Planned |
